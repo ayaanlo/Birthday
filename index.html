@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Anna</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas"></canvas>
+
+  <section id="gate" class="gate">
+    <div class="gate-card">
+      <p class="badge">LEVEL 01 // BIRTHDAY CHECK</p>
+      <h1 id="gate-question">Quick check before you enter: who is the coolest birthday girl?</h1>
+      <p id="gate-hint" class="hint">Pick wisely. Wrong buttons have consequences.</p>
+      <div class="gate-buttons">
+        <button id="btn-right" class="btn btn-cherry">Obviously Anna</button>
+        <button id="btn-wrong" class="btn btn-ghost">Some random NPC</button>
+      </div>
+    </div>
+  </section>
+
+  <main id="site" class="hidden">
+    <header class="hero">
+      <p class="badge">PLAYER ONE: ANNA // JAN 21</p>
+      <h1>Happy Birthday, <span class="accent">Anna</span></h1>
+      <p class="sub">
+        Even from another state, you still get your own cherry-red corner of the internet.
+      </p>
+
+      <div id="countdown" class="countdown">
+        <div class="time-box"><span id="days">00</span><small>Days</small></div>
+        <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+        <div class="time-box"><span id="minutes">00</span><small>Mins</small></div>
+        <div class="time-box"><span id="seconds">00</span><small>Secs</small></div>
+      </div>
+      <p id="countdown-status" class="hint">Counting down to January 21, 2027 (12:00 AM IST)</p>
+
+      <nav class="nav-pills">
+        <a href="#gallery">Art Wall</a>
+        <a href="#channel">Gaming Corner</a>
+        <a href="#letters">Open When</a>
+        <a href="#quiz">Boss Quiz</a>
+      </nav>
+    </header>
+
+    <section id="gallery" class="section">
+      <h2>The Cherry-Red Art Wall</h2>
+      <p class="section-note">Tap any frame to flip open its caption.</p>
+      <div class="grid">
+        <button class="frame" data-caption="Frame 01: Replace pic1.jpg with your favorite photo or her artwork.">
+          <img src="pic1.jpg" alt="Memory 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="art-placeholder">Sketch Slot 01<br /><span>upload pic1.jpg</span></div>
+          <strong>Canvas #01</strong>
+        </button>
+
+        <button class="frame" data-caption="Frame 02: Add a chaotic screenshot or a sketch she sent you.">
+          <img src="pic2.jpg" alt="Memory 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="art-placeholder">Sketch Slot 02<br /><span>upload pic2.jpg</span></div>
+          <strong>Canvas #02</strong>
+        </button>
+
+        <button class="frame" data-caption="Frame 03: Save this spot for her next masterpiece.">
+          <img src="pic3.jpg" alt="Memory 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="art-placeholder">Sketch Slot 03<br /><span>upload pic3.jpg</span></div>
+          <strong>Canvas #03</strong>
+        </button>
+      </div>
+      <p id="frame-caption" class="caption-box">Tap a frame above to inspect it.</p>
+    </section>
+
+    <section id="channel" class="section">
+      <h2>Anna's Gaming Corner</h2>
+      <div class="channel-card">
+        <div>
+          <p class="badge">LIVE QUEST LOG</p>
+          <h3>Small Channel, Main-Character Energy</h3>
+          <p>
+            Official shoutout to the best gamer-artist duo on YouTube. Keep hitting record,
+            keep carrying the lobby, and never delete the funny fails.
+          </p>
+          <ul class="stats">
+            <li><strong>Signature Color:</strong> Cherry Red</li>
+            <li><strong>Side Quest:</strong> Making art look effortless</li>
+            <li><strong>Day-One Subscriber:</strong> Locked in forever</li>
+          </ul>
+        </div>
+        <a
+          id="yt-link"
+          class="btn btn-cherry"
+          href="https://youtube.com"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit Her Channel
+        </a>
+      </div>
+    </section>
+
+    <section id="letters" class="section">
+      <h2>Open When Envelopes</h2>
+      <p class="section-note">Tap an envelope to read the note inside.</p>
+      <div class="envelope-grid">
+        <button class="envelope" data-note="Take a break from the screen, grab water, and remember even a 10-minute rough sketch counts as a win.">
+          Open when you have art block
+        </button>
+        <button class="envelope" data-note="Every big channel started small. One good upload beats ten perfect drafts sitting in your files.">
+          Open after a tough upload
+        </button>
+        <button class="envelope" data-note="Different states, zero drop in chaos. Text me the second something funny happens.">
+          Open when you need a laugh
+        </button>
+      </div>
+      <div id="letter-box" class="letter-box">Pick an envelope to break the seal.</div>
+    </section>
+
+    <section id="quiz" class="section">
+      <h2>Final Boss Quiz</h2>
+      <p class="section-note">Clear 2 quick questions to unlock the birthday note.</p>
+      <div class="quiz-card">
+        <p id="quiz-q"></p>
+        <div id="quiz-options" class="quiz-options"></div>
+        <div id="secret-note" class="secret hidden">
+          <h3>Achievement Unlocked: Best Friend Award</h3>
+          <p>
+            Happy Birthday, Anna. Distance makes hanging out annoying, so I built you a
+            website instead. Wishing you a year full of clean lineart, zero lag, and
+            huge wins on your channel.
+          </p>
+          <button id="confetti-btn" class="btn btn-cherry">Drop More Confetti</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      Made with zero budget and max effort for Anna's birthday.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
